@@ -1,0 +1,5 @@
+{
+  "name": "Smart Boutique Manager",
+  "description": "A comprehensive web application for a local clothing shop to manage categories, products, stock, sales, and view dashboard statistics.",
+  "requestFramePermissions": []
+}
